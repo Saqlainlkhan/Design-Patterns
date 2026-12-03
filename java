@@ -1,3 +1,3 @@
-public int divide(int a, int b) {
+public int div(int d, int b) {
     return a / b;
 }
